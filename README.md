@@ -1,4 +1,4 @@
-                                                         # Kummari Vishwagna
+                                                         VISHWAGNA KUMMARI
 
 AI/ML Enthusiast | B.Sc. Honours Computer Science Student | Python Developer | Data Science & Generative AI
 
